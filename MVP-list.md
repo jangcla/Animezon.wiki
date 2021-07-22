@@ -1,5 +1,5 @@
 # MVP List
-Anime zone is an online shopping site that focuses on the distribution and selling of anime-related merchandise. From a wide selection of anime shows, manga, and accessories, it is the place to buy and sell anime.
+Anime zone is an online shopping site that focuses on the distribution and selling of anime-related merchandise. From a wide selection of anime shows, manga, and accessories, it is ####the place to buy and sell anime.
 
 1. ### New account creation, login, and guest/demo login [~ 2 days]
 + Users can sign up, sign, in, log out
