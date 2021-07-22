@@ -2,7 +2,7 @@ Welcome to the Animezon wiki!
 
 # Animezon Design Documents
 
-[Animezon](no link yet)
+[Animezon](wiki)
 + [MVP list](mvp-list)
 + [Database Schema](Database-Schema)
 + [Sample State](Sample-state)
