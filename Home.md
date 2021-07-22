@@ -3,7 +3,7 @@ Welcome to the Animezon wiki!
 # Animezon Design Documents
 
 
-> * [MVP list](mvp-list)
+>  [MVP list](mvp-list)
 
 > * [Database Schema](Database-Schema)
 
