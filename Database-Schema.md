@@ -18,14 +18,14 @@
 | column name | data type | details                       |
 |-------------|-----------|-------------------------------|
 | user_id     | integer   | not null, indexed, foreign key|
-| title       | string    | not null             |
-| body        | string    | not null             |
-| stars       | integer   | not null             |
-| id          | integer   | not null, primary key|
-| item.id     | integer   | not null, indexed    |
-+ index on ```user_id, presence: true```
-+ index on ```item_id, presence: true``` 
-
+| title       | string    | not null                      |
+| body        | string    | not null                      |
+| stars       | integer   | not null                      |
+| id          | integer   | not null, primary key         |
+| item.id     | integer   | not null, indexed, foreign key|
++ index on ```item_id```, ``` user_ide```
++```author_id``` references ```users``` 
++```item_id``` references ```items``` 
 
 ### ``` items ```
 | column name  | data type | details           |
