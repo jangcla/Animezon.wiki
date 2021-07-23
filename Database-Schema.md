@@ -18,9 +18,20 @@
 | title       | string    | not null          |
 | body        | string    | not null          |
 | stars       | integer   | not null          |
+| id          | integer   | not null          |
+
+
 
 ### ``` items ```
-
+| column name  | data type | details           |
+|--------------|-----------|-------------------|
+| id           | integer   | not null          |
+| name         | string    | not null, indexed |
+| type_id      | integer   | not null, indexed |
+| description  | string    | not null          |
+| stars        | integer   |                   |
+| price        | integer   | not null          |
+| availability | boolean   | not null          |
 
 
 ### ``` cart-items ```
