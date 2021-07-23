@@ -12,10 +12,12 @@
 | updated-at      | datetime  | not null                  |
 
 ### ``` reviews ```
-
-
-
-
+| column name | data type | details           |
+|-------------|-----------|-------------------|
+| user_id     | integer   | not null, indexed |
+| title       | string    | not null          |
+| body        | string    | not null          |
+| stars       | integer   | not null          |
 
 ### ``` items ```
 
