@@ -23,25 +23,29 @@
 | stars       | integer   | not null                      |
 | id          | integer   | not null, primary key         |
 | item.id     | integer   | not null, indexed, foreign key|
-+ index on ```item_id```, ``` user_ide```
++ index on ```[:item_id,  :user_id]```
 + ```author_id``` references ```users``` 
 + ```item_id``` references ```items``` 
 
 ### ``` items ```
-| column name  | data type | details           |
-|--------------|-----------|-------------------|
-| id           | integer   | not null          |
-| name         | string    | not null, indexed |
-| type_tag     | string    | not null, indexed |
-| description  | string    | not null          |
-| review_id    | integer   | not null          |
-| price        | integer   | not null          |
-| availability | boolean   | not null          |
-
+| column name  | data type | details              |
+|--------------|-----------|----------------------|
+| id           | integer   | not null             |
+| name         | string    | not null, indexed    |
+| type_tag     | string    | not null, indexed    |
+| description  | string    | not null             |
+| review_id    | integer   | not null, foreign key|
+| price        | integer   | not null             |
+| availability | boolean   | not null             |
++ index on ``` [:name, :type_tag] presence: true```
++ ```review_id``` references ```reviews```
 
 ### ``` cart-items ```
-| column name | data type | details  |
-|-------------|-----------|----------|
-| item_id     | integer   | not null |
-| cart items  | integer   | not null |
-| user_id     | integer   | not null |
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| item_id     | integer   | not null, indexed, foreign key |
+| cart items  | integer   | not null                       |
+| user_id     | integer   | not null, indexed, foreign key |
++ index on ``` [:item_id, :user_id] pressence: true ```
++ ``` item_id ``` references ``` items ```
++ ``` user_id ``` references ``` users ```
