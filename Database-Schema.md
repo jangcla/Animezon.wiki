@@ -10,6 +10,9 @@
 | session_token   | string    | not null, indexed, unique |
 | created-at      | datetime  | not null                  |
 | updated-at      | datetime  | not null                  |
++ index on ``` username, unique: true```
++ index on ``` email, unique: true```
++ index on ``` session_token, unique: true```
 
 ### ``` reviews ```
 | column name | data type | details              |
@@ -19,7 +22,9 @@
 | body        | string    | not null             |
 | stars       | integer   | not null             |
 | id          | integer   | not null, primary key|
-| item.id     | integer   | not null             |
+| item.id     | integer   | not null, indexed    |
++ index on ```user_id, presence: true```
++ index on ```item_id, presence: true``` 
 
 
 ### ``` items ```
