@@ -24,8 +24,8 @@
 | id          | integer   | not null, primary key         |
 | item.id     | integer   | not null, indexed, foreign key|
 + index on ```item_id```, ``` user_ide```
-+```author_id``` references ```users``` 
-+```item_id``` references ```items``` 
++ ```author_id``` references ```users``` 
++ ```item_id``` references ```items``` 
 
 ### ``` items ```
 | column name  | data type | details           |
