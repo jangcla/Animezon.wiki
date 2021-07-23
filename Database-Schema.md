@@ -12,14 +12,14 @@
 | updated-at      | datetime  | not null                  |
 
 ### ``` reviews ```
-| column name | data type | details           |
-|-------------|-----------|-------------------|
-| user_id     | integer   | not null, indexed |
-| title       | string    | not null          |
-| body        | string    | not null          |
-| stars       | integer   | not null          |
-| id          | integer   | not null          |
-
+| column name | data type | details              |
+|-------------|-----------|----------------------|
+| user_id     | integer   | not null, indexed    |
+| title       | string    | not null             |
+| body        | string    | not null             |
+| stars       | integer   | not null             |
+| id          | integer   | not null, primary key|
+| item.id     | integer   | not null             |
 
 
 ### ``` items ```
@@ -27,9 +27,9 @@
 |--------------|-----------|-------------------|
 | id           | integer   | not null          |
 | name         | string    | not null, indexed |
-| type_id      | integer   | not null, indexed |
+| type_tag     | string    | not null, indexed |
 | description  | string    | not null          |
-| stars        | integer   |                   |
+| review_id    | integer   | not null          |
 | price        | integer   | not null          |
 | availability | boolean   | not null          |
 
