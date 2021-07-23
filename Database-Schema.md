@@ -28,16 +28,18 @@
 + ```item_id``` references ```items``` 
 
 ### ``` items ```
-| column name  | data type | details              |
-|--------------|-----------|----------------------|
-| id           | integer   | not null             |
-| name         | string    | not null, indexed    |
-| type_tag     | string    | not null, indexed    |
-| description  | string    | not null             |
-| review_id    | integer   | not null, foreign key|
-| price        | integer   | not null             |
-| availability | boolean   | not null             |
-+ index on ``` [:name, :type_tag] presence: true```
+| column name  | data type | details             |
+|--------------|-----------|---------------------|
+| id           | integer   | not null            |
+| name         | string    | not null, indexed   |
+| type_tag     | string    | not null, indexed   |
+| description  | string    | not null            |
+| review_id    | integer   | foreign key, indexed|
+| price        | integer   | not null            |
+| availability | boolean   | not null            |
++ index on ``` name, presence: true```
++ index on ``` type tage, presence: true ```
++ index on ``` review_id
 + ```review_id``` references ```reviews```
 
 ### ``` cart-items ```
