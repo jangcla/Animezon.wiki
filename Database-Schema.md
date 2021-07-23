@@ -35,4 +35,8 @@
 
 
 ### ``` cart-items ```
-
+| column name | data type | details  |
+|-------------|-----------|----------|
+| item_id     | integer   | not null |
+| cart items  | integer   | not null |
+| user_id     | integer   | not null |
