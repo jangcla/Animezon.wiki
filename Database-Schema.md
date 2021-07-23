@@ -15,9 +15,9 @@
 + index on ``` session_token, unique: true```
 
 ### ``` reviews ```
-| column name | data type | details              |
-|-------------|-----------|----------------------|
-| user_id     | integer   | not null, indexed    |
+| column name | data type | details                       |
+|-------------|-----------|-------------------------------|
+| user_id     | integer   | not null, indexed, foreign key|
 | title       | string    | not null             |
 | body        | string    | not null             |
 | stars       | integer   | not null             |
