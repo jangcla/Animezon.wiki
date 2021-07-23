@@ -38,7 +38,7 @@
 | price        | integer   | not null            |
 | availability | boolean   | not null            |
 + index on ``` name, presence: true```
-+ index on ``` type tage, presence: true ```
++ index on ``` type_tage, presence: true ```
 + index on ``` review_id ```
 + ```review_id``` references ```reviews```
 
