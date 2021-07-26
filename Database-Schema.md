@@ -48,7 +48,7 @@
 |-------------|-----------|--------------------------------|
 | item_id     | integer   | not null, indexed, foreign key |
 | cart items  | integer   | not null                       |
-| user_id     | integer   | not null, indexed, foreign key |
+| current_user| integer   | not null, indexed, foreign key |
 + index on ``` [:item_id, :user_id] pressence: true ```
 + ``` item_id ``` references ``` items ```
 + ``` user_id ``` references ``` users ```
