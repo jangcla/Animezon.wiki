@@ -37,6 +37,7 @@
 | review_id    | integer   | foreign key, indexed|
 | price        | integer   | not null            |
 | availability | boolean   | not null            |
+| imgUrl       | string    | not null            |
 + index on ``` name, presence: true```
 + index on ``` type_tage, presence: true ```
 + index on ``` review_id ```
