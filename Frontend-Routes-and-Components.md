@@ -1,6 +1,6 @@
 ## Routes and components
 * /
-* splash
+** splash
 * /login
 > * SessionForm
 * /signup
