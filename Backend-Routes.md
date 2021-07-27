@@ -2,5 +2,5 @@
 ### HTML
 * ```GET /``` ```StaticPagesController#root```
 ### API Endpoints
-```users```
+### ```users```
 * ```POST /api/users``` -sign up
