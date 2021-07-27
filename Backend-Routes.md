@@ -22,7 +22,7 @@
 * ``` GET /api/items ``` -returns relevant items (filtered by ```data```/```params```)
 * ``` GET /api/items/:id ``` -returns specific item
 
-#### ``` cart-items ``` 
+#### ``` Cart_items ``` 
 * ``` GET /api/cart-items ``` -returns all items in cart
 * ``` GET /api/cart-item ``` -return an item from the cart
 * ``` POST /api/cart-items/:id ``` -add an item to the cart
