@@ -7,6 +7,10 @@
 #### ```users```
 * ```POST /api/users``` -sign up
 
+#### ```session```
+* ``` POST /api/session ``` -log in
+* ``` DELETE /api/session ``` -log out
+
 #### ```reviews``` 
 * ``` GET /api/reviews ``` -returns all users reviews
 * ``` GET /api/reviews/:id ``` -returns specific review
