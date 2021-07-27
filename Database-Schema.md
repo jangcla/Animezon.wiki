@@ -22,7 +22,7 @@
 | body        | string    | not null                      |
 | stars       | integer   | not null                      |
 | id          | integer   | not null, primary key         |
-| item.id     | integer   | not null, indexed, foreign key|
+| item_id     | integer   | not null, indexed, foreign key|
 + index on ```[:item_id,  :user_id]```
 + ```author_id``` references ```users``` 
 + ```item_id``` references ```items``` 
