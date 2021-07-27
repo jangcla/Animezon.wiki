@@ -23,4 +23,6 @@ Anime zone is an online shopping site that focuses on the distribution and selli
 + Allows the user to add tags to filter available purchases
 + Has a search function to find items by relevant tags and name
 
+6. ### Hosted on Heroku
 
+7. ### Production README
