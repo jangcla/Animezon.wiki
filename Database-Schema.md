@@ -43,11 +43,11 @@
 + index on ``` review_id ```
 + ```review_id``` references ```reviews```
 
-### ``` cart-items ```
+### ``` Cart_items ```
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | item_id     | integer   | not null, indexed, foreign key |
-| cart items  | integer   | not null                       |
+| quantity    | integer   | not null                       |
 | current_user| integer   | not null, indexed, foreign key |
 + index on ``` [:item_id, :user_id] pressence: true ```
 + ``` item_id ``` references ``` items ```
