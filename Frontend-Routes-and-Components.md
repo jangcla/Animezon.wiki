@@ -1,12 +1,12 @@
 ## Routes and components
 * /
-> * splash
+    * splash
 * /login
-> * SessionForm
+    * SessionForm
 * /signup
-> * /SessionForm
+    * /SessionForm
 * /items
-> * ItemsIndex
+    * ItemsIndex
 * /items/:itemId
-> * ItemShow
+    * ItemShow
 
