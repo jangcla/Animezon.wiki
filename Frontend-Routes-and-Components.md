@@ -1,6 +1,6 @@
 ## Routes and components
 * ``` / ```
-    * ``` splash ```
+    * ``` Welcome Page ```
 * ``` /login ``` 
     * ``` SessionForm ```
 * ``` /signup ```
@@ -8,5 +8,7 @@
 * ``` /items ```
     * ``` ItemsIndex ```
 * ``` /items/:itemId ```
-    * ``` ItemShow ```
-
+    * ``` ItemComponent ```
+    * ```ReviewsIndex```
+* ``` /users/user:id ```
+    * ```ProfileComponent```
