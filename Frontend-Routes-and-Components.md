@@ -12,3 +12,6 @@
     * ```ReviewsIndex```
 * ``` /users/user:id ```
     * ```ProfileComponent```
+* ``` /cart ``` 
+    * ``` CartIndex ```
+         * ``` /items/:itemId ```
